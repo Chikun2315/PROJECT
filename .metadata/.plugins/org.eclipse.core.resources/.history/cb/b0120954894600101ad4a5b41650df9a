@@ -1,0 +1,28 @@
+package com.bookingservice.controller;
+
+import java.util.List;
+
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.bookingservice.dto.APIResponse;
+import com.bookingservice.dto.BookingDto;
+
+@RestController
+@RequestMapping("/api/v1/booking")
+public class BookingController {
+	
+	public APIResponse<List<String>> cart(
+			@RequestBody BookingDto bookingDto
+			){
+		
+		
+		APIResponse<String> response = new APIResponse<>();
+		
+		
+		return null;
+	}
+
+}
